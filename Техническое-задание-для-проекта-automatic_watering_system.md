@@ -1,4 +1,4 @@
-                              Техническое задание для проекта automatic_watering_system 
+Техническое задание для проекта automatic_watering_system 
 ***
 
 ## Цель:
